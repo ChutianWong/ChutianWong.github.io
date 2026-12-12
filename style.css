@@ -1,0 +1,77 @@
+@font-face {
+  font-family: Lato;
+  src: url(fonts/lato-400.woff2) format("woff2");
+  font-display: swap;
+}
+@font-face {
+  font-family: Lato;
+  src: url(fonts/lato-700.woff2) format("woff2");
+  font-weight: 700;
+  font-display: swap;
+}
+* { box-sizing: border-box }
+html { scroll-padding-top: 20px }
+body { margin: 0; background: #fff; color: #24292c; font: 16px/1.49 Lato, "Segoe UI", Arial, sans-serif }
+main { width: min(855px, calc(100% - 64px)); margin: 56px auto 36px }
+a, summary { color: #1167b3; text-decoration: none }
+a:hover, summary:hover { color: #a54b04; text-decoration: underline; text-underline-offset: .16em }
+:focus-visible { outline: 2px solid #1974c3; outline-offset: 4px }
+header { display: grid; grid-template-columns: minmax(0,1fr) 205px; column-gap: 48px; align-items: center }
+p, h1, h2, h3, dl, dd { margin: 0 }
+h1, h2, h3 { line-height: 1.22; color: #14191d }
+h1 { font-size: 34px; font-weight: 400; text-align: center; margin-bottom: 20px; letter-spacing: -.03em }
+h2 { font-size: 24px; font-weight: 400; letter-spacing: -.018em; margin-bottom: 25px }
+.intro p + p { margin-top: 11px }
+.portrait { grid-column: 2; grid-row: 1; width: 100%; height: auto; border-radius: 2px }
+nav { margin-top: 20px; display: flex; justify-content: center; flex-wrap: wrap; font-size: 15.5px }
+nav a + a::before, .links a + a::before { content: "/"; margin: 0 .69em; color: #9099a2; display: inline-block }
+section { margin-top: 47px }
+article { display: grid; grid-template-columns: 196px minmax(0,1fr); align-items: center; gap: 29px; font-size: 15.5px; line-height: 1.39 }
+article + article { margin-top: 34px }
+h3 { font-weight: 700; font-size: 17px; line-height: 1.34; margin-bottom: 4px }
+.venue { font-style: italic; margin-top: 2px }
+.links { margin-top: 4px }
+.summary { margin-top: 8px; color: #31393e }
+.figure { display: flex; justify-content: center; align-items: center; cursor: zoom-in; min-height: 116px }
+.figure img { display: block; width: 100%; height: auto; object-fit: contain; max-height: 167px }
+details { margin-top: 24px; margin-left: 225px; font-size: 15.5px }
+summary { cursor: pointer; width: fit-content }
+.more { margin: 18px 0 0; padding-left: 1.24em }
+.more li { margin-bottom: 15px }
+.more li > a:first-child, dt { font-weight: 700 }
+dl { display: grid; grid-template-columns: 196px minmax(0,1fr); gap: 14px 29px; font-size: 15.5px }
+footer { display: flex; justify-content: space-between; font-size: 14px; padding: 18px 0; margin-top: 42px; border-top: 1px solid #e4e6e9 }
+dialog { width: fit-content; max-width: 95vw; max-height: 94dvh; padding: 38px 21px 16px; border: 0; background: white; border-radius: 5px }
+dialog::backdrop { background: rgb(12 17 20 / 78%) }
+dialog img { display: block; margin: auto; width: auto; max-width: 100%; max-height: 73dvh; object-fit: contain }
+dialog p { max-width: 72ch; margin: 14px auto 0; font-size: 15px; color: #40484e }
+dialog button { position: absolute; right: 3px; top: 0; width: 40px; height: 38px; border: 0; background: transparent; font-size: 26px; cursor: pointer; color: #24292c }
+@media (max-width: 740px) {
+  main { width: calc(100% - 44px); margin-top: 32px }
+  header { grid-template-columns: minmax(0,1fr) 25%; column-gap: 24px }
+  article, dl { grid-template-columns: 25% minmax(0,1fr); column-gap: 21px }
+  details { margin-left: calc(25% + 21px) }
+}
+@media (max-width: 585px) {
+  main { width: calc(100% - 40px); margin-top: 29px }
+  .portrait { width: 96px; float: right; margin: 1px 0 9px 16px }
+  header { display: flow-root }
+  .intro { display: contents }
+  h1 { font-size: 29px; text-align: left; margin-bottom: 13px }
+  nav { justify-content: flex-start; font-size: 15px; row-gap: 6px }
+  nav a + a::before { margin: 0 .5em }
+  article, dl { display: block }
+  h2 { font-size: 23px; margin-bottom: 18px }
+  .figure { min-height: 0; margin: 16px auto; width: 88% }
+  .figure img { max-height: 200px }
+  article + article { border-top: 1px solid #edf0f2; padding-top: 10px; margin-top: 23px }
+  details { margin-left: 0 }
+  section { margin-top: 34px }
+  dd { margin-top: 3px }
+  dt + dd:not(:last-child) { margin-bottom: 16px }
+}
+@media print {
+  main { width: 100%; margin-top: 0 }
+  nav, dialog, footer, summary { display: none }
+  article { break-inside: avoid }
+}

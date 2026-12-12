@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="512" viewBox="0 0 380 256" role="img" aria-labelledby="t d">
+<title id="t">Time-resolved spot trajectories</title>
+<desc id="d">Schematic. Two sensor tracks cross in projection, while their events occur at different times.</desc>
+<defs>
+ <marker id="arrow" orient="auto" markerWidth="7" markerHeight="7" refX="5" refY="3.5"><path d="M0 0L6 3.5L0 7Z" fill="#627580"/></marker>
+ <path id="plane" d="M0 1L128 38V174L0 137Z" stroke="#92a8bd" stroke-width="1.1" fill="#f3f7fb"/>
+</defs>
+<rect width="380" height="256" fill="white"/>
+<g transform="translate(18 9)">
+ <use href="#plane" transform="translate(201 0)"/>
+ <use href="#plane" transform="translate(100 26)" opacity=".8"/>
+ <use href="#plane" transform="translate(0 53)" opacity=".8"/>
+ <g stroke="#879cab" stroke-width="1" stroke-dasharray="4 4">
+  <path d="M0 54L201 1M0 190L201 137M128 91L329 38M128 227L329 174"/>
+  <path d="M23 104L301 146M22 166L261 89"/>
+ </g>
+ <g fill="none" stroke-width="4" stroke-linecap="round" stroke-dasharray=".1 8">
+  <path d="M23 104L301 146" stroke="#b84219"/>
+  <path d="M22 166L261 89" stroke="#0861a3"/>
+ </g>
+ <g fill="#0861a3"><circle cx="22" cy="166" r="6"/><circle cx="141.5" cy="127.5" r="6"/><circle cx="261" cy="89" r="6"/></g>
+ <g fill="#b84219"><circle cx="23" cy="104" r="6"/><circle cx="162" cy="125" r="6"/><circle cx="301" cy="146" r="6"/></g>
+ <path d="M156 227L323 184" stroke="#627580" stroke-width="1.8" marker-end="url(#arrow)"/>
+ <text x="255" y="221" font-size="18" font-family="Arial,sans-serif" fill="#3c545f" transform="rotate(-14 255 221)">time</text>
+ <text x="0" y="20" font-size="15" font-family="Arial,sans-serif" fill="#597182">Schematic</text>
+</g></svg>

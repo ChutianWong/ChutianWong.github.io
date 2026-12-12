@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
+  <title>Chutian Wang · Computational Imaging at HKU</title>
+  <meta name="description" content="Chutian Wang studies computational imaging with event cameras at the University of Hong Kong. Selected work on super-resolution, holography and wavefront sensing, with code and data.">
+  <link rel="canonical" href="https://chutianwong.github.io/">
+  <link rel="preload" href="fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="page.js"></script>
+</head>
+<body>
+  <main>
+    <header id="about">
+      <img class="portrait" src="images/chutian-wang.jpg" width="720" height="815" alt="Chutian Wang">
+      <div class="intro">
+        <h1>Chutian Wang</h1>
+        <p>I work on computational imaging at the <a href="https://isl.eee.hku.hk/team/chutian_wang">Imaging Systems Laboratory</a>, <a href="https://www.hku.hk/">The University of Hong Kong</a>, with <a href="https://web.ece.hku.hk/~elam/">Edmund Y. Lam</a>.</p>
+        <p>What can we learn from motion during a camera exposure? An event camera records when individual pixels get brighter or darker. I use the timing of these changes to recover fine detail, reconstruct optical fields and measure how wavefronts evolve.</p>
+        <p>I also build <a href="#software">open-source tools</a> for reading papers and working with AI agents.</p>
+        <nav aria-label="Contact and profiles"><a href="mailto:ctwang@eee.hku.hk">Email</a><a href="https://scholar.google.com/citations?user=YrNzoXgAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/ChutianWong">GitHub</a><a href="#research">Research</a></nav>
+      </div>
+    </header>
+
+    <section id="research">
+      <h2>Selected research</h2>
+      <article>
+        <a class="figure" href="images/neurosr.png" aria-label="Enlarge the microscope reconstruction comparison">
+          <img src="images/neurosr.png" alt="Earthworm section reconstructed with EDI and NeuroSR. The lower row shows the same region at higher magnification.">
+        </a>
+        <div>
+          <h3><a href="https://github.com/ChutianWong/isl_diff_event">NeuroSR · Neuromorphic high-throughput imaging via transport-induced differential sensing</a></h3>
+          <p>Chutian Wang, S. Zhu, N. Chen, J. Wu, S. Li, Y. Li, Y. Zhu, R. Chen, Y. Zhang and E. Y. Lam</p>
+          <p class="venue">Research software and recordings</p>
+          <p class="links"><a href="https://github.com/ChutianWong/isl_diff_event">Code</a><a href="https://doi.org/10.6084/m9.figshare.33545614">Data</a><a href="https://ece.hku.hk/events/20251201-3/">HKU seminar</a></p>
+          <p class="summary">As a sample moves across the sensor, the timing of events reveals detail along the direction of motion. NeuroSR combines these measurements with one blurred frame to reconstruct the moving sample.</p>
+        </div>
+      </article>
+      <article>
+        <a class="figure" href="images/phase.png" aria-label="Enlarge the hologram, amplitude and phase comparisons">
+          <img src="images/phase.png" width="1896" height="1125" alt="Holograms, event measurements and recovered amplitude and phase in the inline holography experiment.">
+        </a>
+        <div>
+          <h3><a href="https://doi.org/10.1364/COSI.2026.CM1D.3">Joint Event-Frame Phase Retrieval in Inline Holography</a></h3>
+          <p>Chutian Wang, Shuo Zhu, Yanmin Zhu and Edmund Y. Lam</p>
+          <p class="venue">Computational Optical Sensing and Imaging (COSI), 2026</p>
+          <p class="links"><a href="https://doi.org/10.1364/COSI.2026.CM1D.3">Paper</a><a href="https://www.eee.hku.hk/optima/pub/conference/2607_COSI.pdf">PDF</a><a href="bib/phase.bib">BibTeX</a></p>
+          <p class="summary">When a hologram loses contrast, events still record how the interference pattern changes. We use both measurements to recover the amplitude and phase of the optical field.</p>
+        </div>
+      </article>
+      <article>
+        <a class="figure" href="images/spots.svg" aria-label="Enlarge the schematic of overlapping spot trajectories">
+          <img src="images/spots.svg" width="380" height="256" alt="Illustration of lenslet spots crossing in a sensor frame and separating when their time coordinates are retained.">
+        </a>
+        <div>
+          <h3><a href="https://doi.org/10.1002/lpor.202400647">Angle-Based Neuromorphic Wave Normal Sensing</a></h3>
+          <p>Chutian Wang, Shuo Zhu, Pei Zhang, Kaiqiang Wang, Jianqing Huang and Edmund Y. Lam</p>
+          <p class="venue">Laser &amp; Photonics Reviews 19, 2400647 (2025)</p>
+          <p class="links"><a href="https://doi.org/10.1002/lpor.202400647">Paper</a><a href="https://www.eee.hku.hk/optima/pub/journal/2502_LPR.pdf">PDF</a><a href="bib/neurosh.bib">BibTeX</a></p>
+          <p class="summary">In a Shack–Hartmann sensor, moving spots can overlap during an exposure. By tracking each spot in space and time, NeuroSH resolves the ambiguity in its displacement.</p>
+        </div>
+      </article>
+      <details>
+        <summary>More publications</summary>
+        <ol class="more">
+          <li><a href="https://doi.org/10.1117/12.3078671">Motion-resolved event-based holographic imaging</a><br>Chutian Wang, Shuo Li, Shuo Zhu and Edmund Y. Lam<br><i>Advanced Optical Imaging Technologies</i>, SPIE, 2025 · <a href="https://www.eee.hku.hk/optima/pub/conference/2510_PAa.pdf">PDF</a></li>
+          <li><a href="https://doi.org/10.1364/OL.548088">Event-driven neuromorphic holography for dynamic particle imaging</a><br>Zhou Ge, Chutian Wang, Jianqing Huang and Edmund Y. Lam<br><i>Optics Letters</i> 50, 1496–1499 (2025) · <a href="https://www.eee.hku.hk/optima/pub/journal/2503_OL.pdf">PDF</a></li>
+          <li><a href="https://doi.org/10.1364/COSI.2024.CM2B.1">Intelligent Quantum Sensing with Computational Neuromorphic Imaging</a><br>Chutian Wang, Madhav Gupta, Zhiqin Chu and Edmund Y. Lam<br><i>Computational Optical Sensing and Imaging</i>, 2024 · <a href="https://www.eee.hku.hk/optima/pub/conference/2407_COSIc.pdf">PDF</a></li>
+        </ol>
+      </details>
+    </section>
+
+    <section id="software">
+      <h2>Open-source software</h2>
+      <dl>
+        <dt><a href="https://github.com/ChutianWong/Dot2API">Dot2API</a></dt>
+        <dd>Turn your personal ChatGPT Dot into an OpenAI-compatible API. <a href="https://chutianwong.github.io/Dot2API/">Interactive demo</a></dd>
+        <dt><a href="https://github.com/ChutianWong/claude-codex-dual">Claude–Codex Dual</a></dt>
+        <dd>Pair Claude and Codex on a coding task, then have a fresh reviewer check the changes.</dd>
+        <dt><a href="https://github.com/ChutianWong/knowledge-fetch">Knowledge Fetch</a></dt>
+        <dd>Turn a BibTeX file into a reading library with a note for each paper and PDFs where available.</dd>
+      </dl>
+    </section>
+    <footer><a href="https://scholar.google.com/citations?user=YrNzoXgAAAAJ&amp;hl=en">All publications</a><a href="#about">Back to top ↑</a></footer>
+  </main>
+
+  <dialog aria-labelledby="caption">
+    <button type="button" aria-label="Close figure" autofocus>×</button>
+    <img alt="">
+    <p id="caption"></p>
+  </dialog>
+</body>
+</html>
