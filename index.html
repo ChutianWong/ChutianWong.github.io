@@ -6,86 +6,297 @@
   <meta name="color-scheme" content="light">
   <meta name="referrer" content="no-referrer">
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self'; style-src 'self'; font-src 'self'; script-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'">
-  <title>Chutian Wang · Computational Imaging at HKU</title>
-  <meta name="description" content="Chutian Wang studies computational imaging with event cameras at the University of Hong Kong. Selected work on super-resolution, holography and wavefront sensing, with code and data.">
+  <title>Chutian Wang 王楚天 | Computational Imaging at HKU</title>
+  <meta name="description" content="Chutian Wang studies computational imaging at the University of Hong Kong. Publications, code and data on event cameras, microscopy, digital holography and wavefront sensing.">
   <link rel="canonical" href="https://chutianwong.github.io/">
   <link rel="preload" href="fonts/lato-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="fonts/lato-700.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="style.css">
   <script defer src="page.js"></script>
 </head>
 <body>
+  <a class="skip" href="#publications">Skip to publications</a>
+  <header class="masthead">
+    <div class="wrap bar">
+      <a class="wordmark" href="#about">Chutian Wang</a>
+      <nav aria-label="Main">
+        <a href="#about">About</a>
+        <a href="#publications">Publications</a>
+        <a href="#honors">Honors</a>
+        <a href="#software">Software</a>
+      </nav>
+    </div>
+  </header>
   <main>
-    <header id="about">
-      <img class="portrait" src="images/chutian-wang.jpg" width="720" height="815" alt="Chutian Wang">
-      <div class="intro">
-        <h1>Chutian Wang</h1>
-        <p>I work on computational imaging at the <a href="https://isl.eee.hku.hk/team/chutian_wang">Imaging Systems Laboratory</a>, <a href="https://www.hku.hk/">The University of Hong Kong</a>, with <a href="https://web.ece.hku.hk/~elam/">Edmund Y. Lam</a>.</p>
-        <p>What can we learn from motion during a camera exposure? An event camera records when individual pixels get brighter or darker. I use the timing of these changes to recover fine detail, reconstruct optical fields and measure how wavefronts evolve.</p>
-        <p>I also build <a href="#software">open-source tools</a> for reading papers and working with AI agents.</p>
-        <nav aria-label="Contact and profiles"><a href="mailto:ctwang@eee.hku.hk">Email</a><a href="https://scholar.google.com/citations?user=YrNzoXgAAAAJ&amp;hl=en">Google Scholar</a><a href="https://github.com/ChutianWong">GitHub</a><a href="#research">Research</a></nav>
+    <section id="about" aria-labelledby="name">
+      <div class="profile wrap">
+        <div class="identity">
+          <img class="portrait" src="images/chutian-scholar.jpg" alt="Chutian Wang" width="256" height="246" fetchpriority="high">
+          <div>
+            <h1 id="name">Chutian Wang <span lang="zh-Hans">王楚天</span></h1>
+            <p class="lab">Imaging Systems Laboratory</p>
+            <p class="institution">The University of Hong Kong</p>
+            <p class="email"><a href="mailto:ctwang@eee.hku.hk">ctwang@eee.hku.hk</a></p>
+            <div class="profiles">
+              <a href="https://scholar.google.com/citations?user=YrNzoXgAAAAJ&amp;hl=en">Google Scholar</a>
+              <a href="https://github.com/ChutianWong">GitHub</a>
+              <a href="https://isl.eee.hku.hk/team/chutian_wang">Lab profile</a>
+            </div>
+          </div>
+        </div>
+        <div class="biography">
+          <p>I study how event cameras can recover details that disappear during a camera exposure. My work spans high-throughput microscopy, digital holography and wavefront sensing.</p>
+          <p>I did my doctoral research in Electrical and Computer Engineering at the <a href="https://www.hku.hk/">University of Hong Kong</a> with <a href="https://web.ece.hku.hk/~elam/">Edmund Y. Lam</a>. I received my MSc in Optics and Photonics with distinction from Imperial College London and my BSc in Applied Physics from the University of Science and Technology Beijing.</p>
+        </div>
       </div>
-    </header>
-
-    <section id="research">
-      <h2>Selected research</h2>
-      <article>
-        <a class="figure" href="images/neurosr.png" aria-label="Enlarge the microscope reconstruction comparison">
-          <img src="images/neurosr.png" alt="Earthworm section reconstructed with EDI and NeuroSR. The lower row shows the same region at higher magnification.">
-        </a>
-        <div>
-          <h3><a href="https://github.com/ChutianWong/isl_diff_event">NeuroSR · Neuromorphic high-throughput imaging via transport-induced differential sensing</a></h3>
-          <p>Chutian Wang, S. Zhu, N. Chen, J. Wu, S. Li, Y. Li, Y. Zhu, R. Chen, Y. Zhang and E. Y. Lam</p>
-          <p class="venue">Research software and recordings</p>
-          <p class="links"><a href="https://github.com/ChutianWong/isl_diff_event">Code</a><a href="https://doi.org/10.6084/m9.figshare.33545614">Data</a><a href="https://ece.hku.hk/events/20251201-3/">HKU seminar</a></p>
-          <p class="summary">As a sample moves across the sensor, the timing of events reveals detail along the direction of motion. NeuroSR combines these measurements with one blurred frame to reconstruct the moving sample.</p>
-        </div>
-      </article>
-      <article>
-        <a class="figure" href="images/phase.png" aria-label="Enlarge the hologram, amplitude and phase comparisons">
-          <img src="images/phase.png" width="1896" height="1125" alt="Holograms, event measurements and recovered amplitude and phase in the inline holography experiment.">
-        </a>
-        <div>
-          <h3><a href="https://doi.org/10.1364/COSI.2026.CM1D.3">Joint Event-Frame Phase Retrieval in Inline Holography</a></h3>
-          <p>Chutian Wang, Shuo Zhu, Yanmin Zhu and Edmund Y. Lam</p>
-          <p class="venue">Computational Optical Sensing and Imaging (COSI), 2026</p>
-          <p class="links"><a href="https://doi.org/10.1364/COSI.2026.CM1D.3">Paper</a><a href="https://www.eee.hku.hk/optima/pub/conference/2607_COSI.pdf">PDF</a><a href="bib/phase.bib">BibTeX</a></p>
-          <p class="summary">When a hologram loses contrast, events still record how the interference pattern changes. We use both measurements to recover the amplitude and phase of the optical field.</p>
-        </div>
-      </article>
-      <article>
-        <a class="figure" href="images/spots.svg" aria-label="Enlarge the schematic of overlapping spot trajectories">
-          <img src="images/spots.svg" width="380" height="256" alt="Illustration of lenslet spots crossing in a sensor frame and separating when their time coordinates are retained.">
-        </a>
-        <div>
-          <h3><a href="https://doi.org/10.1002/lpor.202400647">Angle-Based Neuromorphic Wave Normal Sensing</a></h3>
-          <p>Chutian Wang, Shuo Zhu, Pei Zhang, Kaiqiang Wang, Jianqing Huang and Edmund Y. Lam</p>
-          <p class="venue">Laser &amp; Photonics Reviews 19, 2400647 (2025)</p>
-          <p class="links"><a href="https://doi.org/10.1002/lpor.202400647">Paper</a><a href="https://www.eee.hku.hk/optima/pub/journal/2502_LPR.pdf">PDF</a><a href="bib/neurosh.bib">BibTeX</a></p>
-          <p class="summary">In a Shack–Hartmann sensor, moving spots can overlap during an exposure. By tracking each spot in space and time, NeuroSH resolves the ambiguity in its displacement.</p>
-        </div>
-      </article>
-      <details>
-        <summary>More publications</summary>
-        <ol class="more">
-          <li><a href="https://doi.org/10.1117/12.3078671">Motion-resolved event-based holographic imaging</a><br>Chutian Wang, Shuo Li, Shuo Zhu and Edmund Y. Lam<br><i>Advanced Optical Imaging Technologies</i>, SPIE, 2025 · <a href="https://www.eee.hku.hk/optima/pub/conference/2510_PAa.pdf">PDF</a></li>
-          <li><a href="https://doi.org/10.1364/OL.548088">Event-driven neuromorphic holography for dynamic particle imaging</a><br>Zhou Ge, Chutian Wang, Jianqing Huang and Edmund Y. Lam<br><i>Optics Letters</i> 50, 1496–1499 (2025) · <a href="https://www.eee.hku.hk/optima/pub/journal/2503_OL.pdf">PDF</a></li>
-          <li><a href="https://doi.org/10.1364/COSI.2024.CM2B.1">Intelligent Quantum Sensing with Computational Neuromorphic Imaging</a><br>Chutian Wang, Madhav Gupta, Zhiqin Chu and Edmund Y. Lam<br><i>Computational Optical Sensing and Imaging</i>, 2024 · <a href="https://www.eee.hku.hk/optima/pub/conference/2407_COSIc.pdf">PDF</a></li>
-        </ol>
-      </details>
     </section>
 
-    <section id="software">
-      <h2>Open-source software</h2>
-      <dl>
-        <dt><a href="https://github.com/ChutianWong/Dot2API">Dot2API</a></dt>
-        <dd>Turn your personal ChatGPT Dot into an OpenAI-compatible API. <a href="https://chutianwong.github.io/Dot2API/">Interactive demo</a></dd>
-        <dt><a href="https://github.com/ChutianWong/claude-codex-dual">Claude–Codex Dual</a></dt>
-        <dd>Pair Claude and Codex on a coding task, then have a fresh reviewer check the changes.</dd>
-        <dt><a href="https://github.com/ChutianWong/knowledge-fetch">Knowledge Fetch</a></dt>
-        <dd>Turn a BibTeX file into a reading library with a note for each paper and PDFs where available.</dd>
-      </dl>
-    </section>
-    <footer><a href="https://scholar.google.com/citations?user=YrNzoXgAAAAJ&amp;hl=en">All publications</a><a href="#about">Back to top ↑</a></footer>
+    <div class="wrap content">
+      <section id="publications" aria-labelledby="research">
+        <div class="section-title">
+          <h2 id="research">Selected publications</h2>
+          <nav class="years" aria-label="Jump to publication year">
+            <a href="#year-2026">2026</a><a href="#year-2025">2025</a><a href="#year-2024">2024</a>
+          </nav>
+        </div>
+        <div class="publication-tools">
+          <div class="filters" role="group" aria-label="Filter publications" hidden>
+            <button type="button" aria-pressed="true" data-filter="all">All</button>
+            <button type="button" aria-pressed="false" data-filter="journal">Journals</button>
+            <button type="button" aria-pressed="false" data-filter="conference">Conferences</button>
+          </div>
+          <span class="sr" role="status" id="results"></span>
+          <a class="collection" href="bib/chutian-wang.bib" download>Download BibTeX</a>
+        </div>
+      <section class="year" id="year-2026" aria-labelledby="label-2026">
+        <h3 id="label-2026">2026</h3>
+        <div class="papers">
+          <article id="neurosr" data-kind="journal" class="illustrated">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.21203/rs.3.rs-9045382/v1">Neuromorphic High-Throughput Imaging via Transport-Induced Differential Sensing</a></h4>
+              <p class="authors"><strong>Chutian Wang</strong>, S. Zhu, N. Chen, J. Wu, S. Li, Y. Li, Y. Zhu, R. Chen, Y. Zhang, E. Y. Lam</p>
+              <p class="venue"><i>Nature Communications</i>, accepted</p>
+              <p class="resources"><a href="https://doi.org/10.21203/rs.3.rs-9045382/v1">Preprint</a><a href="https://github.com/ChutianWong/isl_diff_event">Code</a><a href="https://doi.org/10.6084/m9.figshare.33545614">Data</a><a href="https://ece.hku.hk/events/20251201-3/">Talk</a><a href="bib/wang2026neuromorphichighthroughput.bib" download>BibTeX</a></p>
+            </div>
+            <a href="images/neurosr.png" class="figure" aria-label="Enlarge figure for Neuromorphic High-Throughput Imaging via Transport-Induced Differential Sensing">
+              <img src="images/neurosr.png" width="1080" height="960" alt="EDI and NeuroSR reconstructions of the same moving specimen, with magnified views below." loading="lazy">
+            </a>
+          </article>
+          <article id="chen2026selfcalibratedneuromorphic" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1364/OPTICA.585766">Self-calibrated neuromorphic hyperspectral derivative imaging</a></h4>
+              <p class="authors">R. Chen, <strong>Chutian Wang</strong>, Y. Li, Y. Cao, S. Zhu, E. Y. Lam</p>
+              <p class="venue"><i>Optica</i> 13(4), 587–590</p>
+              <p class="resources"><a href="https://doi.org/10.1364/OPTICA.585766">Paper</a><a href="bib/chen2026selfcalibratedneuromorphic.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="phase-retrieval" data-kind="conference" class="illustrated">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1364/COSI.2026.CM1D.3">Joint Event-Frame Phase Retrieval in Inline Holography</a></h4>
+              <p class="authors"><strong>Chutian Wang</strong>, S. Zhu, Y. Zhu, E. Y. Lam</p>
+              <p class="venue"><i>Computational Optical Sensing and Imaging (COSI)</i>, CM1D.3</p>
+              <p class="resources"><a href="https://doi.org/10.1364/COSI.2026.CM1D.3">Paper</a><a href="https://www.eee.hku.hk/optima/pub/conference/2607_COSI.pdf">PDF</a><a href="bib/phase.bib" download>BibTeX</a></p>
+            </div>
+            <a href="images/phase.png" class="figure" aria-label="Enlarge figure for Joint Event-Frame Phase Retrieval in Inline Holography">
+              <img src="images/phase.png" width="1896" height="1125" alt="Event and frame measurements alongside the recovered amplitude and phase of an inline hologram." loading="lazy">
+            </a>
+          </article>
+          <article id="zhang2026advanceddeeplearning" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1016/j.pquantelec.2026.100638">Advanced deep learning for digital holography: A review</a></h4>
+              <p class="authors">Y. Zhang, N. Chen, Y. Zhu, J. Chen, <strong>Chutian Wang</strong>, T. Zeng, E. Y. Lam</p>
+              <p class="venue"><i>Progress in Quantum Electronics</i> 109, 100638</p>
+              <p class="resources"><a href="https://doi.org/10.1016/j.pquantelec.2026.100638">Paper</a><a href="bib/zhang2026advanceddeeplearning.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="li2026polarizationholographicphenotyping" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1002/advs.77832">Polarization Holographic 4D Phenotyping Reveals Nanoplastic Induced Dysfunction in Zooplankton</a></h4>
+              <p class="authors">Y. Li, Y. Zhu, J. Chen, R. Chen, Y.-W. Ho, <strong>Chutian Wang</strong>, J. K.-H. Fang, K. K. Tsia, E. Y. Lam</p>
+              <p class="venue"><i>Advanced Science</i>, e77832</p>
+              <p class="resources"><a href="https://doi.org/10.1002/advs.77832">Paper</a><a href="bib/li2026polarizationholographicphenotyping.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="year" id="year-2025" aria-labelledby="label-2025">
+        <h3 id="label-2025">2025</h3>
+        <div class="papers">
+          <article id="neurosh" data-kind="journal" class="illustrated">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1002/lpor.202400647">Angle-Based Neuromorphic Wave Normal Sensing</a></h4>
+              <p class="authors"><strong>Chutian Wang</strong>, S. Zhu, P. Zhang, K. Wang, J. Huang, E. Y. Lam</p>
+              <p class="venue"><i>Laser &amp; Photonics Reviews</i> 19(4), 2400647 <span class="award">HKU Student Publication Award</span></p>
+              <p class="resources"><a href="https://doi.org/10.1002/lpor.202400647">Paper</a><a href="https://www.eee.hku.hk/optima/pub/journal/2502_LPR.pdf">PDF</a><a href="bib/neurosh.bib" download>BibTeX</a></p>
+            </div>
+            <a href="images/spots.svg" class="figure" aria-label="Enlarge figure for Angle-Based Neuromorphic Wave Normal Sensing">
+              <img src="images/spots.svg" width="380" height="256" alt="Schematic showing how two spots with overlapping paths can be distinguished by their timing." loading="lazy">
+            </a>
+          </article>
+          <article id="wang2025differentiableeventbased" data-kind="conference">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1364/DH.2025.DTu2C.3">Differentiable Event-based Holography</a></h4>
+              <p class="authors"><strong>Chutian Wang</strong>, S. Zhu, J. Wu, N. Chen, E. Y. Lam</p>
+              <p class="venue"><i>Digital Holography and Three-Dimensional Imaging (DH)</i>, DTu2C.3</p>
+              <p class="resources"><a href="https://doi.org/10.1364/DH.2025.DTu2C.3">Paper</a><a href="https://www.eee.hku.hk/optima/pub/conference/2508_DH.pdf">PDF</a><a href="bib/wang2025differentiableeventbased.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="wang2025motionresolvedevent" data-kind="conference">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1117/12.3078671">Motion-resolved event-based holographic imaging</a></h4>
+              <p class="authors"><strong>Chutian Wang</strong>, S. Li, S. Zhu, E. Y. Lam</p>
+              <p class="venue"><i>SPIE Photonics Asia · Advanced Optical Imaging Technologies VIII</i> 13717, 1371709</p>
+              <p class="resources"><a href="https://doi.org/10.1117/12.3078671">Paper</a><a href="https://www.eee.hku.hk/optima/pub/conference/2510_PAa.pdf">PDF</a><a href="bib/wang2025motionresolvedevent.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="zhu2025ultrafastdynamicdefect" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1002/advs.202510338">Ultrafast Dynamic Defect Inspection With Computational Neuromorphic Imaging</a></h4>
+              <p class="authors">S. Zhu, Q. Yin, <strong>Chutian Wang</strong>, J. Huang, E. Y. Lam</p>
+              <p class="venue"><i>Advanced Science</i> 12(44), e10338</p>
+              <p class="resources"><a href="https://doi.org/10.1002/advs.202510338">Paper</a><a href="bib/zhu2025ultrafastdynamicdefect.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="wu2025sweepevgseventbased" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1109/TCSVT.2025.3583735">SweepEvGS: Event-Based 3D Gaussian Splatting for Macro and Micro Radiance Field Rendering From a Single Sweep</a></h4>
+              <p class="authors">J. Wu, S. Zhu, <strong>Chutian Wang</strong>, B. Shi, E. Y. Lam</p>
+              <p class="venue"><i>IEEE Transactions on Circuits and Systems for Video Technology</i> 35(12), 12734–12746</p>
+              <p class="resources"><a href="https://doi.org/10.1109/TCSVT.2025.3583735">Paper</a><a href="bib/wu2025sweepevgseventbased.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="ge2025eventdrivenneuromorphic" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1364/OL.548088">Event-driven neuromorphic holography for dynamic particle imaging</a></h4>
+              <p class="authors">Z. Ge, <strong>Chutian Wang</strong>, J. Huang, E. Y. Lam</p>
+              <p class="venue"><i>Optics Letters</i> 50(5), 1496–1499</p>
+              <p class="resources"><a href="https://doi.org/10.1364/OL.548088">Paper</a><a href="https://www.eee.hku.hk/optima/pub/journal/2503_OL.pdf">PDF</a><a href="bib/ge2025eventdrivenneuromorphic.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="wu2025allfocusfourier" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.34133/adi.0133">All-in-Focus Fourier Ptychographic Microscopy via 3D Implicit Neural Representation</a></h4>
+              <p class="authors">J. Wu, <strong>Chutian Wang</strong>, S. Zhu, Y. Tian, E. Y. Lam</p>
+              <p class="venue"><i>Advanced Devices &amp; Instrumentation</i> 6, 0133</p>
+              <p class="resources"><a href="https://doi.org/10.34133/adi.0133">Paper</a><a href="bib/wu2025allfocusfourier.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="huang2025computationalpolarizedholography" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1063/5.0245936">Computational polarized holography for automatic monitoring of microplastics in scattering aquatic environments</a></h4>
+              <p class="authors">J. Huang, S. Zhu, Y. Li, <strong>Chutian Wang</strong>, E. Y. Lam</p>
+              <p class="venue"><i>APL Photonics</i> 10(3), 036114</p>
+              <p class="resources"><a href="https://doi.org/10.1063/5.0245936">Paper</a><a href="bib/huang2025computationalpolarizedholography.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="zhang2025neuromorphicimagingsuper" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1109/TCSVT.2024.3482436">Neuromorphic Imaging With Super-Resolution</a></h4>
+              <p class="authors">P. Zhang, S. Zhu, <strong>Chutian Wang</strong>, Y. Zhao, E. Y. Lam</p>
+              <p class="venue"><i>IEEE Transactions on Circuits and Systems for Video Technology</i> 35(2), 1715–1727</p>
+              <p class="resources"><a href="https://doi.org/10.1109/TCSVT.2024.3482436">Paper</a><a href="bib/zhang2025neuromorphicimagingsuper.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="chen2025eventbasedrapid" data-kind="conference">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1364/COSI.2025.CTh3B.5">Event-based Rapid Organoid Imaging</a></h4>
+              <p class="authors">R. Chen, Y. Li, <strong>Chutian Wang</strong>, S. Ma, E. Y. Lam</p>
+              <p class="venue"><i>Computational Optical Sensing and Imaging (COSI)</i>, CTh3B.5</p>
+              <p class="resources"><a href="https://doi.org/10.1364/COSI.2025.CTh3B.5">Paper</a><a href="bib/chen2025eventbasedrapid.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="year" id="year-2024" aria-labelledby="label-2024">
+        <h3 id="label-2024">2024</h3>
+        <div class="papers">
+          <article id="wang2024usedeeplearning" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1038/s41377-023-01340-x">On the use of deep learning for phase recovery</a></h4>
+              <p class="authors">K. Wang, L. Song, <strong>Chutian Wang</strong>, Z. Ren, G. Zhao, J. Dou, J. Di, G. Barbastathis, R. Zhou, J. Zhao, E. Y. Lam</p>
+              <p class="venue"><i>Light: Science &amp; Applications</i> 13(1), 4</p>
+              <p class="resources"><a href="https://doi.org/10.1038/s41377-023-01340-x">Paper</a><a href="bib/wang2024usedeeplearning.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="wu2024eventbasedgaussian" data-kind="conference">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1109/MLSP58920.2024.10734753">EV-GS: Event-Based Gaussian Splatting for Efficient and Accurate Radiance Field Rendering</a></h4>
+              <p class="authors">J. Wu, S. Zhu, <strong>Chutian Wang</strong>, E. Y. Lam</p>
+              <p class="venue"><i>IEEE Workshop on Machine Learning for Signal Processing (MLSP)</i>, 1–6 <span class="award">MLSP Best Paper Award, Third Place</span></p>
+              <p class="resources"><a href="https://doi.org/10.1109/MLSP58920.2024.10734753">Paper</a><a href="bib/wu2024eventbasedgaussian.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="chen2024spectrumsynthesiscomputational" data-kind="conference">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1364/COSI.2024.CM2B.3">Spectrum synthesis with computational neuromorphic imaging</a></h4>
+              <p class="authors">R. Chen, S. Zhu, <strong>Chutian Wang</strong>, E. Y. Lam</p>
+              <p class="venue"><i>Computational Optical Sensing and Imaging (COSI)</i>, CM2B.3 <span class="award">Best Student Paper Award nomination</span></p>
+              <p class="resources"><a href="https://doi.org/10.1364/COSI.2024.CM2B.3">Paper</a><a href="bib/chen2024spectrumsynthesiscomputational.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="zhang2024neuromorphicimagingjoint" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1109/TIP.2024.3374074">Neuromorphic Imaging With Joint Image Deblurring and Event Denoising</a></h4>
+              <p class="authors">P. Zhang, H. Liu, Z. Ge, <strong>Chutian Wang</strong>, E. Y. Lam</p>
+              <p class="venue"><i>IEEE Transactions on Image Processing</i> 33, 2318–2333</p>
+              <p class="resources"><a href="https://doi.org/10.1109/TIP.2024.3374074">Paper</a><a href="bib/zhang2024neuromorphicimagingjoint.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="zhu2024neuromorphicencryptioncombining" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1117/1.APN.3.5.056002">Neuromorphic encryption: combining speckle correlography and event data for enhanced security</a></h4>
+              <p class="authors">S. Zhu, <strong>Chutian Wang</strong>, J. Huang, P. Zhang, J. Han, E. Y. Lam</p>
+              <p class="venue"><i>Advanced Photonics Nexus</i> 3(5), 056002</p>
+              <p class="resources"><a href="https://doi.org/10.1117/1.APN.3.5.056002">Paper</a><a href="bib/zhu2024neuromorphicencryptioncombining.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="zhu2024efficientnonline" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1364/OL.530066">Efficient non-line-of-sight tracking with computational neuromorphic imaging</a></h4>
+              <p class="authors">S. Zhu, Z. Ge, <strong>Chutian Wang</strong>, J. Han, E. Y. Lam</p>
+              <p class="venue"><i>Optics Letters</i> 49(13), 3584–3587</p>
+              <p class="resources"><a href="https://doi.org/10.1364/OL.530066">Paper</a><a href="bib/zhu2024efficientnonline.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+          <article id="zhang2024neuromorphicimagingclassification" data-kind="journal">
+            <div class="citation">
+              <h4><a href="https://doi.org/10.1016/j.neucom.2023.127010">Neuromorphic imaging and classification with graph learning</a></h4>
+              <p class="authors">P. Zhang, <strong>Chutian Wang</strong>, E. Y. Lam</p>
+              <p class="venue"><i>Neurocomputing</i> 565, 127010</p>
+              <p class="resources"><a href="https://doi.org/10.1016/j.neucom.2023.127010">Paper</a><a href="bib/zhang2024neuromorphicimagingclassification.bib" download>BibTeX</a></p>
+            </div>
+          </article>
+        </div>
+      </section>
+        <p class="all-pubs"><a href="https://scholar.google.com/citations?user=YrNzoXgAAAAJ&amp;hl=en">All publications on Google Scholar <span aria-hidden="true">↗</span></a></p>
+      </section>
+
+      <section id="honors" aria-labelledby="honors-title">
+        <h2 id="honors-title">Selected honors</h2>
+        <dl class="recognition">
+          <div><dt>2025</dt><dd>Student Publication Award, The University of Hong Kong</dd></div>
+          <div><dt>2024</dt><dd>Best Paper Award, Third Place, IEEE MLSP</dd></div>
+          <div><dt>2024</dt><dd>Best Student Paper Award nomination, Optica COSI</dd></div>
+          <div><dt>2018</dt><dd>Huang Kun Scholarship, Chinese Academy of Sciences</dd></div>
+        </dl>
+      </section>
+
+      <section id="software" aria-labelledby="software-title">
+        <h2 id="software-title">Open-source software</h2>
+        <dl class="projects">
+          <div><dt><a href="https://github.com/ChutianWong/Dot2API">Dot2API</a></dt>
+            <dd>Call a personal ChatGPT Dot through an OpenAI-compatible API. <a href="https://chutianwong.github.io/Dot2API/">Interactive demo</a></dd></div>
+          <div><dt><a href="https://github.com/ChutianWong/claude-codex-dual">Claude–Codex Dual</a></dt>
+            <dd>Pair Claude and Codex on a coding task and review the changes independently.</dd></div>
+          <div><dt><a href="https://github.com/ChutianWong/knowledge-fetch">Knowledge Fetch</a></dt>
+            <dd>Build a reading library from a BibTeX file, with paper notes and available PDFs.</dd></div>
+        </dl>
+      </section>
+      <footer>
+        <span>Chutian Wang · The University of Hong Kong</span>
+        <a href="#about">Back to top ↑</a>
+      </footer>
+    </div>
   </main>
 
   <dialog aria-labelledby="caption">
