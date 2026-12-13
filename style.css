@@ -77,7 +77,7 @@ h2 { font-size: 29px; line-height: 1.25; letter-spacing: -.025em }
 .year + .year { border-top: 1px solid var(--rule); margin-top: 31px }
 .year h3 { font-weight: 400; font-size: 26px; font-variant-numeric: tabular-nums; color: var(--slate); line-height: 1.12 }
 .papers article + article { border-top: 1px solid #e8ebee; padding-top: 22px; margin-top: 22px }
-.illustrated { display: grid; grid-template-columns: minmax(0,1fr) 178px; gap: 32px; align-items: center }
+.illustrated { display: grid; grid-template-columns: minmax(0,1fr) 208px; gap: 32px; align-items: center }
 h4 { font-size: 19px; line-height: 1.35; letter-spacing: -.01em }
 h4 a { color: var(--ink) }
 h4 a:hover { color: var(--blue) }
@@ -88,7 +88,7 @@ h4 a:hover { color: var(--blue) }
 .resources { margin-top: 6px; font-size: 15px }
 .resources a { padding: 2px 0 }
 .figure { display: block; cursor: zoom-in }
-.figure img { display: block; margin-inline: auto; width: 100%; height: auto; max-height: 147px; object-fit: contain }
+.figure img { display: block; width: 100%; height: auto }
 .figure:hover img { outline: 1px solid var(--rule); outline-offset: 4px }
 .all-pubs { padding-left: 106px; margin-top: 28px }
 #honors, #software { margin-top: 56px }
@@ -113,7 +113,7 @@ html:has(dialog[open]) { overflow: hidden }
   .biography { font-size: 17px }
   .year, .recognition > div { grid-template-columns: 78px 1fr }
   .all-pubs { padding-left: 78px }
-  .illustrated { grid-template-columns: minmax(0,1fr) 135px; gap: 20px }
+  .illustrated { grid-template-columns: minmax(0,1fr) 166px; gap: 20px }
   .year h3 { font-size: 22px }
 }
 @media(max-width: 675px) {
@@ -140,8 +140,7 @@ html:has(dialog[open]) { overflow: hidden }
   .year { display: block; padding-top: 22px }
   .year h3 { font-size: 21px; margin-bottom: 14px; font-weight: 700 }
   .illustrated { display: flex; flex-direction: column; align-items: stretch; gap: 14px }
-  .figure { align-self: center; width: min(74%,244px) }
-  .figure img { max-height: 165px }
+  .figure { align-self: center; width: min(90%,356px) }
   .all-pubs { padding-left: 0 }
   h4 { font-size: 18px }
   .authors, .venue, dl { font-size: 15px }
