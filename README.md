@@ -2,7 +2,7 @@
 
 Source for [my academic homepage](https://chutianwong.github.io/).
 
-The portrait comes from my [Google Scholar profile](https://scholar.google.com/citations?user=YrNzoXgAAAAJ&hl=en). See also my [HKU Imaging Systems Laboratory profile](https://isl.eee.hku.hk/team/chutian_wang). The selected papers are available as a [BibTeX collection](bib/chutian-wang.bib). The NeuroSR entry links to the preprint and uses the acceptance status listed on the [coauthor's publication page](https://lachlan.lazying.art/publications.html).
+The portrait comes from my [Google Scholar profile](https://scholar.google.com/citations?user=YrNzoXgAAAAJ&hl=en). See also my [HKU Imaging Systems Laboratory profile](https://isl.eee.hku.hk/team/chutian_wang). The selected papers are available as a [BibTeX collection](bib/chutian-wang.bib). The NeuroSR entry cites the [Research Square preprint, v1](https://doi.org/10.21203/rs.3.rs-9045382/v1).
 
 Publication images are the complete Figure 1 extracted from each linked paper. Entries without a verified Figure 1 use text only.
 
